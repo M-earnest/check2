@@ -1,16 +1,4 @@
-
-![diler logo](../static/logo.png)
-
-
-# Welcome!
-
-Hello everyone and welcome to the course page for X
-
-## Course name
-
-Within this course we will explore X
-
-You can use the following sections to navigate through the content of the lecture:
+ture:
 
 * [Overview & procedure ](https://m-earnest.github.io/course_template_diler/general_information/overview.html)
 
